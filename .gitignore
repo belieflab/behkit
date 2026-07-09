@@ -1,0 +1,8 @@
+task*
+qc_reports/*
+!qc_reports/.gitkeep
+study*
+CLAUDE.md
+AGENTS.md
+.DS_Store
+data/*

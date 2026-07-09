@@ -1,0 +1,2 @@
+subject_id	session_id	task_name	study_id	total_trials	missing_responses	missing_response_rate	mean_rt	rt_sd	median_rt	fast_responses	fast_response_rate	min_rt	max_rt	accuracy_mean	accuracy_sd	n_correct	n_incorrect	exclude_flag	exclude_reasons
+sub-001	ses-01	ug	IRB2026-01234	60	0	0.0	3.062891486824568	2.6345582800725467	1.8548392257653177	0	0.0	0.660084854462184	11.931831517838871					0	none

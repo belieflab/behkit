@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: impact-pipeline
+Version: 0.1.0
+Summary: Yale IMPACT behavioral data pipeline: raw CSV -> BIDS TSV -> QC -> aggregate report
+Requires-Python: >=3.10
+Requires-Dist: pandas>=2.0
+Requires-Dist: numpy>=1.24
+Requires-Dist: matplotlib>=3.7
+Requires-Dist: seaborn>=0.12
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
